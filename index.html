@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Snake & Ladder</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🐍 Snake & Ladder 🎲</h1>
+
+  <div class="container">
+
+    <!-- BOARD -->
+    <div id="board"></div>
+
+    <!-- SIDE PANEL -->
+    <div class="panel">
+
+      <div class="score-box">
+        🔴 Player 1 :
+        <span id="p1">1</span>
+      </div>
+
+      <div class="score-box">
+        🔵 Player 2 :
+        <span id="p2">1</span>
+      </div>
+
+      <div class="dice-box">
+        🎲 <span id="dice">0</span>
+      </div>
+
+      <button id="rollBtn" onclick="rollDice()">
+        Roll Dice
+      </button>
+
+      <button id="resetBtn" onclick="resetGame()">
+        Reset Game
+      </button>
+
+      <h3 id="turn">Player 1's Turn</h3>
+
+      <p id="msg">Start the game!</p>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
